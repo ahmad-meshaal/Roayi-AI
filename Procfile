@@ -1,0 +1,1 @@
+web: npx drizzle-kit push && npm start
